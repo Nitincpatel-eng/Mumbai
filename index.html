@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shree Vaibhav Laxmi Enterprises | Shuttering Contractor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color:#000; }
+    .slider img { animation: fade 20s infinite; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .slider img:nth-child(2){animation-delay:4s}
+    .slider img:nth-child(3){animation-delay:8s}
+    .slider img:nth-child(4){animation-delay:12s}
+    .slider img:nth-child(5){animation-delay:16s}
+    @keyframes fade {0%{opacity:0}10%{opacity:1}30%{opacity:1}40%{opacity:0}100%{opacity:0}}
+  </style>
+</head>
+<body class="text-yellow-400"><header class="bg-black border-b border-yellow-400 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+    <div class="flex items-center gap-3"><img src="LOGO_IMAGE_HERE" alt="Shree Vaibhav Laxmi Enterprises Logo" class="h-12" /><h1 class="text-xl font-bold">Shree Vaibhav Laxmi Enterprises</h1></div>
+    <nav class="space-x-4 font-semibold">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header><section class="relative h-[65vh] overflow-hidden">
+  <div class="slider">
+    <img src="https://files.oaiusercontent.com/file- KAtV4B29zJj05z0T56R6f4pL" />
+    <img src="https://files.oaiusercontent.com/file- A0B1C2D3E4F5G6H7I8J9K0L1" />
+    <img src="https://files.oaiusercontent.com/file- Z9Y8X7W6V5U4T3S2R1Q0P908" />
+    <img src="https://files.oaiusercontent.com/file- KAtV4B29zJj05z0T56R6f4pL" />
+    <img src="https://files.oaiusercontent.com/file- A0B1C2D3E4F5G6H7I8J9K0L1" />
+  </div>
+  <div class="absolute inset-0 bg-black/60 flex items-center justify-center text-center">
+    <div>
+      <h2 class="text-3xl md:text-5xl font-bold">Professional Shuttering Contractor</h2>
+      <p class="mt-2">Mumbai • Quality • Trust • Safety</p>
+    </div>
+  </div>
+</section><section id="about" class="max-w-7xl mx-auto p-6">
+  <h2 class="text-2xl font-bold mb-3">About Company</h2>
+  <p><b>Owner:</b> Mr. Nitin C Patel</p>
+  <p>We are experienced building construction & shuttering contractors providing reliable formwork solutions across Mumbai.</p>
+</section><section id="projects" class="bg-yellow-400 text-black p-6">
+  <h2 class="text-2xl font-bold mb-4 text-center">Project Gallery</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-7xl mx-auto text-center">
+    <div>
+      <img src="https://files.oaiusercontent.com/file- KAtV4B29zJj05z0T56R6f4pL" class="rounded shadow" />
+      <p class="mt-2 font-bold">Residential Building – Ghatkopar East</p>
+    </div>
+    <div>
+      <img src="https://files.oaiusercontent.com/file- A0B1C2D3E4F5G6H7I8J9K0L1" class="rounded shadow" />
+      <p class="mt-2 font-bold">Commercial RCC Project – Andheri</p>
+    </div>
+    <div>
+      <img src="https://files.oaiusercontent.com/file- Z9Y8X7W6V5U4T3S2R1Q0P908" class="rounded shadow" />
+      <p class="mt-2 font-bold">Slab & Column Shuttering – Powai</p>
+    </div>
+  </div>
+</section><section class="max-w-7xl mx-auto p-6">
+  <h2 class="text-2xl font-bold mb-4">Client Testimonials</h2>
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="bg-black border border-yellow-400 p-4 rounded">"Strong shuttering work, slab quality excellent."<br><b>- Rajesh Sharma, Ghatkopar</b></div>
+    <div class="bg-black border border-yellow-400 p-4 rounded">"On-time completion and professional team."<br><b>- Mahesh Patil, Andheri</b></div>
+    <div class="bg-black border border-yellow-400 p-4 rounded">"Very reliable contractor for RCC work."<br><b>- Sunil Verma, Powai</b></div>
+  </div>
+</section><section id="contact" class="bg-yellow-400 text-black p-6">
+  <h2 class="text-2xl font-bold mb-4">Inquiry / Quotation</h2>
+  <form onsubmit="sendWhatsApp();return false;" class="grid gap-4 max-w-xl">
+    <input id="name" required placeholder="Your Name" class="p-2 border rounded" />
+    <input id="phone" required placeholder="Phone Number" class="p-2 border rounded" />
+    <textarea id="msg" placeholder="Project Details" class="p-2 border rounded"></textarea>
+    <button class="bg-black text-yellow-400 p-2 rounded font-bold">Send on WhatsApp</button>
+  </form>
+</section><section class="max-w-7xl mx-auto p-6">
+  <iframe class="w-full h-64" src="https://www.google.com/maps?q=Ghatkopar,Mumbai&output=embed"></iframe>
+</section><footer class="bg-black border-t border-yellow-400 p-6 text-center">
+  <p>📞 9167004003 | ✉️ shreevaibhavlaxmienterprises@com</p>
+  <p>📍 Ghatkopar, Mumbai, India</p>
+</footer><a href="https://wa.me/919167004003" class="fixed bottom-6 right-6 bg-yellow-400 text-black p-4 rounded-full shadow-lg font-bold">WhatsApp</a>
+
+<script>
+function sendWhatsApp(){
+  const n=document.getElementById('name').value;
+  const p=document.getElementById('phone').value;
+  const m=document.getElementById('msg').value;
+  const text=`Name: ${n}%0APhone: ${p}%0AMessage: ${m}`;
+  window.open(`https://wa.me/919167004003?text=${text}`,'_blank');
+}
+</script></body>
+</html>
