@@ -3,89 +3,178 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shree Vaibhav Laxmi Enterprises | Shuttering Contractor</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Shree Vaibhav Laxmi Enterprises – Professional Shuttering & Building Construction Contractor in Mumbai." />
   <style>
-    body { background-color:#000; }
-    .slider img { animation: fade 20s infinite; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-    .slider img:nth-child(2){animation-delay:4s}
-    .slider img:nth-child(3){animation-delay:8s}
-    .slider img:nth-child(4){animation-delay:12s}
-    .slider img:nth-child(5){animation-delay:16s}
-    @keyframes fade {0%{opacity:0}10%{opacity:1}30%{opacity:1}40%{opacity:0}100%{opacity:0}}
+    :root{
+      --blue:#0a3d62;
+      --light-blue:#1e90ff;
+      --white:#ffffff;
+      --gray:#f4f6f8;
+      --dark:#222;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:Arial, Helvetica, sans-serif;}
+    body{background:var(--gray);color:var(--dark);}
+    header{background:linear-gradient(90deg,var(--blue),var(--light-blue));color:var(--white);padding:15px 40px;display:flex;justify-content:space-between;align-items:center;}
+    header h1{font-size:22px;}
+    nav a{color:var(--white);margin-left:20px;text-decoration:none;font-weight:bold;}
+    nav a:hover{text-decoration:underline;}/* Slider */
+.slider{position:relative;height:420px;overflow:hidden;}
+.slide{position:absolute;width:100%;height:100%;background-size:cover;background-position:center;opacity:0;animation:slideAnim 15s infinite;}
+.slide:nth-child(1){background-image:url('https://images.unsplash.com/photo-1581093458791-9f3c3900df4b');}
+.slide:nth-child(2){background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e');animation-delay:5s;}
+.slide:nth-child(3){background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');animation-delay:10s;}
+
+@keyframes slideAnim{
+  0%{opacity:0}
+  10%{opacity:1}
+  30%{opacity:1}
+  40%{opacity:0}
+  100%{opacity:0}
+}
+
+.slider-content{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#fff;text-align:center;background:rgba(0,0,0,0.5);padding:30px;border-radius:10px;}
+.slider-content h2{font-size:36px;margin-bottom:10px;}
+
+section{padding:60px 40px;background:var(--white);margin:20px;border-radius:10px;}
+section h2{text-align:center;color:var(--blue);margin-bottom:30px;font-size:30px;}
+
+.services,.gallery,.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.card{background:#f9fbfd;border:1px solid #e1e6eb;border-radius:10px;padding:25px;text-align:center;}
+.card h3{color:var(--light-blue);margin-bottom:10px;}
+
+.gallery img{width:100%;border-radius:10px;height:180px;object-fit:cover;}
+
+.testimonial{background:#eef5ff;padding:20px;border-radius:10px;}
+
+.contact-box{max-width:900px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:30px;}
+.contact-box form input,.contact-box form textarea{width:100%;padding:12px;margin-bottom:10px;border-radius:6px;border:1px solid #ccc;}
+.contact-box form button{background:var(--light-blue);color:#fff;border:none;padding:12px;border-radius:6px;font-size:16px;cursor:pointer;}
+
+iframe{width:100%;height:300px;border:0;border-radius:10px;}
+
+footer{background:var(--blue);color:#fff;text-align:center;padding:15px;margin-top:30px;}
+
+/* WhatsApp Button */
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;padding:15px 18px;border-radius:50%;font-size:22px;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,0.3);}    
+
+@media(max-width:768px){.contact-box{grid-template-columns:1fr}.slider-content h2{font-size:24px}header{flex-direction:column;gap:10px}}
+
   </style>
 </head>
-<body class="text-yellow-400"><header class="bg-black border-b border-yellow-400 sticky top-0 z-50">
-  <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
-    <div class="flex items-center gap-3"><img src="LOGO_IMAGE_HERE" alt="Shree Vaibhav Laxmi Enterprises Logo" class="h-12" /><h1 class="text-xl font-bold">Shree Vaibhav Laxmi Enterprises</h1></div>
-    <nav class="space-x-4 font-semibold">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<body><header>
+  <h1>Shree Vaibhav Laxmi Enterprises</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header><div class="slider" id="home">
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e')"></div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1581093458791-9f3c3900df4b');animation-delay:4s"></div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');animation-delay:8s"></div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1570129477492-45c003edd2be');animation-delay:12s"></div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');animation-delay:16s"></div>
+  <div class="slider-content">
+    <h2>Premium Shuttering Contractor</h2>
+    <p>Strong Foundation • Quality Work • On-Time Delivery</p>
   </div>
-</header><section class="relative h-[65vh] overflow-hidden">
-  <div class="slider">
-    <img src="https://files.oaiusercontent.com/file- KAtV4B29zJj05z0T56R6f4pL" />
-    <img src="https://files.oaiusercontent.com/file- A0B1C2D3E4F5G6H7I8J9K0L1" />
-    <img src="https://files.oaiusercontent.com/file- Z9Y8X7W6V5U4T3S2R1Q0P908" />
-    <img src="https://files.oaiusercontent.com/file- KAtV4B29zJj05z0T56R6f4pL" />
-    <img src="https://files.oaiusercontent.com/file- A0B1C2D3E4F5G6H7I8J9K0L1" />
+</div>
+  <div class="slide"></div>
+  <div class="slide"></div>
+  <div class="slider-content">
+    <h2>Premium Shuttering Contractor</h2>
+    <p>Strong Foundation • Quality Work • On-Time Delivery</p>
   </div>
-  <div class="absolute inset-0 bg-black/60 flex items-center justify-center text-center">
-    <div>
-      <h2 class="text-3xl md:text-5xl font-bold">Professional Shuttering Contractor</h2>
-      <p class="mt-2">Mumbai • Quality • Trust • Safety</p>
+</div><section id="about">
+  <h2>About Us</h2>
+  <p style="text-align:center;max-width:900px;margin:auto;line-height:1.7">
+    <strong>Shree Vaibhav Laxmi Enterprises</strong> is a trusted shuttering & construction contractor based in <strong>Ghatkopar, Mumbai</strong>. 
+    Led by <strong>Mr. Nitin C. Patel</strong>, we deliver strong, safe and premium quality shuttering solutions.
+  </p>
+</section><section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card"><h3>Shuttering Work</h3><p>Residential & commercial shuttering.</p></div>
+    <div class="card"><h3>Slab & Column</h3><p>Accurate slab, beam & column shuttering.</p></div>
+    <div class="card"><h3>Manpower Supply</h3><p>Skilled shuttering labour & supervision.</p></div>
+    <div class="card"><h3>Project Execution</h3><p>On-time & safe execution.</p></div>
+  </div>
+</section><section id="gallery">
+  <h2>Our Projects</h2>
+  <div class="gallery">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41" />
+      <h3>Vaibhav Heights</h3>
+      <p>Ghatkopar East, Mumbai<br><strong>Residential Project</strong></p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd" />
+      <h3>Laxmi Commercial Complex</h3>
+      <p>Andheri East, Mumbai<br><strong>Commercial Project</strong></p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" />
+      <h3>Shree Ganesh Residency</h3>
+      <p>Powai, Mumbai<br><strong>Residential Project</strong></p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" />
+      <h3>Patel Business Hub</h3>
+      <p>Kurla West, Mumbai<br><strong>Commercial Project</strong></p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e" />
+      <h3>Om Sai Apartment</h3>
+      <p>Vikhroli East, Mumbai<br><strong>Residential Project</strong></p>
     </div>
   </div>
-</section><section id="about" class="max-w-7xl mx-auto p-6">
-  <h2 class="text-2xl font-bold mb-3">About Company</h2>
-  <p><b>Owner:</b> Mr. Nitin C Patel</p>
-  <p>We are experienced building construction & shuttering contractors providing reliable formwork solutions across Mumbai.</p>
-</section><section id="projects" class="bg-yellow-400 text-black p-6">
-  <h2 class="text-2xl font-bold mb-4 text-center">Project Gallery</h2>
-  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-7xl mx-auto text-center">
+</section><section>
+  <h2>Client Testimonials</h2>
+  <div class="testimonials">
+    <div class="testimonial">“Shuttering ka kaam bahut strong aur finishing perfect thi. Slab quality excellent rahi.”<br><strong>— Builder, Ghatkopar East</strong></div>
+    <div class="testimonial">“Time par kaam complete kiya aur site par proper safety maintain ki.”<br><strong>— Developer, Andheri West</strong></div>
+    <div class="testimonial">“RCC shuttering ke liye bahut reliable contractor hain. Repeat work denge.”<br><strong>— Developer, Powai</strong></div>
+    <div class="testimonial">“Material aur labour dono high quality ke the. Overall experience very good.”<br><strong>— Builder, Vikhroli</strong></div>
+    <div class="testimonial">“Column aur beam shuttering bilkul accurate thi, koi complaint nahi aayi.”<br><strong>— Builder, Chembur</strong></div>
+    <div class="testimonial">“Professional team, clear communication aur on-time delivery.”<br><strong>— Builder, Kurla</strong></div>
+    <div class="testimonial">“Commercial project ke liye shuttering ka kaam bahut smooth raha.”<br><strong>— Developer, Andheri East</strong></div>
+    <div class="testimonial">“Site supervision achha tha aur kaam quality ke saath complete hua.”<br><strong>— Developer, Mulund</strong></div>
+    <div class="testimonial">“Mumbai me best shuttering contractor me se ek. Highly recommended.”<br><strong>— Builder, Powai</strong></div>
+    <div class="testimonial">“Budget ke andar high-quality shuttering solution provide kiya.”<br><strong>— Builder, Ghatkopar West</strong></div>
+  </div>
+</section><section id="contact">
+  <h2>Inquiry / Quotation</h2>
+  <div class="contact-box">
+    <form onsubmit="sendWhatsApp(event)">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="tel" id="mobile" placeholder="Mobile Number" required />
+      <input type="text" id="location" placeholder="Project Location" />
+      <textarea id="requirement" rows="4" placeholder="Your Requirement"></textarea>
+      <button type="submit">Send Inquiry</button>
+    </form>
     <div>
-      <img src="https://files.oaiusercontent.com/file- KAtV4B29zJj05z0T56R6f4pL" class="rounded shadow" />
-      <p class="mt-2 font-bold">Residential Building – Ghatkopar East</p>
-    </div>
-    <div>
-      <img src="https://files.oaiusercontent.com/file- A0B1C2D3E4F5G6H7I8J9K0L1" class="rounded shadow" />
-      <p class="mt-2 font-bold">Commercial RCC Project – Andheri</p>
-    </div>
-    <div>
-      <img src="https://files.oaiusercontent.com/file- Z9Y8X7W6V5U4T3S2R1Q0P908" class="rounded shadow" />
-      <p class="mt-2 font-bold">Slab & Column Shuttering – Powai</p>
+      <p><strong>Address:</strong> Ghatkopar, Mumbai – India</p>
+      <p><strong>Phone:</strong> +91 91670 04003</p>
+      <p><strong>Email:</strong> shreevaibhavlaxmienterprises@com</p>
+      <iframe src="https://www.google.com/maps?q=Ghatkopar%20Mumbai&output=embed"></iframe>
     </div>
   </div>
-</section><section class="max-w-7xl mx-auto p-6">
-  <h2 class="text-2xl font-bold mb-4">Client Testimonials</h2>
-  <div class="grid md:grid-cols-3 gap-4">
-    <div class="bg-black border border-yellow-400 p-4 rounded">"Strong shuttering work, slab quality excellent."<br><b>- Rajesh Sharma, Ghatkopar</b></div>
-    <div class="bg-black border border-yellow-400 p-4 rounded">"On-time completion and professional team."<br><b>- Mahesh Patil, Andheri</b></div>
-    <div class="bg-black border border-yellow-400 p-4 rounded">"Very reliable contractor for RCC work."<br><b>- Sunil Verma, Powai</b></div>
-  </div>
-</section><section id="contact" class="bg-yellow-400 text-black p-6">
-  <h2 class="text-2xl font-bold mb-4">Inquiry / Quotation</h2>
-  <form onsubmit="sendWhatsApp();return false;" class="grid gap-4 max-w-xl">
-    <input id="name" required placeholder="Your Name" class="p-2 border rounded" />
-    <input id="phone" required placeholder="Phone Number" class="p-2 border rounded" />
-    <textarea id="msg" placeholder="Project Details" class="p-2 border rounded"></textarea>
-    <button class="bg-black text-yellow-400 p-2 rounded font-bold">Send on WhatsApp</button>
-  </form>
-</section><section class="max-w-7xl mx-auto p-6">
-  <iframe class="w-full h-64" src="https://www.google.com/maps?q=Ghatkopar,Mumbai&output=embed"></iframe>
-</section><footer class="bg-black border-t border-yellow-400 p-6 text-center">
-  <p>📞 9167004003 | ✉️ shreevaibhavlaxmienterprises@com</p>
-  <p>📍 Ghatkopar, Mumbai, India</p>
-</footer><a href="https://wa.me/919167004003" class="fixed bottom-6 right-6 bg-yellow-400 text-black p-4 rounded-full shadow-lg font-bold">WhatsApp</a>
+</section><a class="whatsapp" href="https://wa.me/919167004003" target="_blank">💬</a>
 
-<script>
-function sendWhatsApp(){
-  const n=document.getElementById('name').value;
-  const p=document.getElementById('phone').value;
-  const m=document.getElementById('msg').value;
-  const text=`Name: ${n}%0APhone: ${p}%0AMessage: ${m}`;
-  window.open(`https://wa.me/919167004003?text=${text}`,'_blank');
+<footer>© 2025 Shree Vaibhav Laxmi Enterprises | All Rights Reserved</footer><script>
+function sendWhatsApp(e){
+  e.preventDefault();
+  var name=document.getElementById('name').value;
+  var mobile=document.getElementById('mobile').value;
+  var location=document.getElementById('location').value;
+  var req=document.getElementById('requirement').value;
+
+  var msg=`New Inquiry%0AName: ${name}%0AMobile: ${mobile}%0ALocation: ${location}%0ARequirement: ${req}`;
+
+  window.open(`https://wa.me/919167004003?text=${msg}`,'_blank');
+  window.location.href=`mailto:shreevaibhavlaxmienterprises@com?subject=New Inquiry&body=${msg}`;
 }
 </script></body>
-</html>
+    </html>
